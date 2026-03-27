@@ -603,8 +603,247 @@ const fullQuizData = [
         options: ["La pulizia fisica dei dispositivi.", "Un insieme di pratiche di sicurezza informatica di base e regolari (come aggiornamenti, backup, password forti) mantenute per garantire la salute del sistema.", "L'uso di una VPN.", "La firma digitale di tutti i documenti."],
         answer: "Un insieme di pratiche di sicurezza informatica di base e regolari (come aggiornamenti, backup, password forti) mantenute per garantire la salute del sistema.",
         hint: "È l'analogia con l'igiene personale, applicata alla sicurezza digitale."
-    }
-    // FINE PANIERE
+    },
+    {
+    "question": "Quale protocollo di sicurezza garantisce che una connessione web tra browser e server sia crittografata, indicato dall'URL che inizia con `https://`?",
+    "options": ["HTTP", "FTP", "SMTP", "HTTPS"],
+    "answer": "HTTPS",
+    "hint": "La 'S' alla fine sta per 'Secure'. Syllabus 4.1.6[documento][1][2][3][4]."
+  },
+  {
+    "question": "Come identifichi un sito sicuro nella barra degli indirizzi del browser?",
+    "options": ["Lucchetto chiuso + https:// + certificato SSL valido", "Solo www.", "Icona casa", "Nessun indicatore"],
+    "answer": "Lucchetto chiuso + https:// + certificato SSL valido",
+    "hint": "Controlla dettagli cliccando lucchetto. Syllabus 4.1.6[documento][1][4]."
+  },
+  {
+    "question": "Certificati SSL/TLS servono per?",
+    "options": ["Cifrare dati + autenticare identità sito", "Comprimere immagini", "Tradurre pagine", "Salvare password"],
+    "answer": "Cifrare dati + autenticare identità sito",
+    "hint": "Protezione intercettazioni. [2][3][4]."
+  },
+  {
+    "question": "Software antivirus principale funzione?",
+    "options": ["Rilevare/rimuovere malware + scansioni regolari", "Creare documenti", "Gestire email", "Navigare web"],
+    "answer": "Rilevare/rimuovere malware + scansioni regolari",
+    "hint": "Protezione sistema. Syllabus 4.1.5[documento]."
+  },
+  {
+    "question": "Per attivare/disattivare macro in Office (sicurezza)?",
+    "options": ["Centro protezione → Impostazioni macro → Disabilita con notifica", "File → Salva", "Stampa", "Nuovo"],
+    "answer": "Centro protezione → Impostazioni macro → Disabilita con notifica",
+    "hint": "Evita esecuzione automatica. Syllabus 4.1.22 p.176[documento]."
+  },
+  {
+    "question": "Password manager vantaggi?",
+    "options": ["Genera/salva password complesse + autenticazione 2FA", "Semplifica password uguali", "Nessuna crittografia", "Solo memo"],
+    "answer": "Genera/salva password complesse + autenticazione 2FA",
+    "hint": "Sicurezza avanzata. Syllabus 4.1.10[documento]."
+  },
+  {
+    "question": "Phishing è?",
+    "options": ["Email false per rubare credenziali/dati sensibili", "Virus file", "Aggiornamento sistema", "Backup"],
+    "answer": "Email false per rubare credenziali/dati sensibili",
+    "hint": "Riconosci URL sospetti. Syllabus 4.1.15[documento]."
+  },
+  {
+    "question": "Backup dati: 3-2-1 rule significa?",
+    "options": ["3 copie, 2 media diversi, 1 offsite", "3 password, 2 account, 1 email", "3 antivirus, 2 firewall, 1 VPN", "3 aggiornamenti, 2 scansioni, 1 test"],
+    "answer": "3 copie, 2 media diversi, 1 offsite",
+    "hint": "Protezione disastri. Best practice cybersecurity 2024[documento]."
+  },
+  {
+    "question": "VPN (Virtual Private Network) funzione principale?",
+    "options": ["Crittografare traffico internet + mascherare IP", "Salvare file", "Creare presentazioni", "Chiamare video"],
+    "answer": "Crittografare traffico internet + mascherare IP",
+    "hint": "WiFi pubblici. Syllabus 4.1.18[documento]."
+  },
+  {
+    "question": "GDPR: quanti giorni ha titolare trattamento per rispondere a richiesta accesso dati?",
+    "options": ["1 mese (estensibile 2 mesi)", "24 ore", "7 giorni", "Immediato"],
+    "answer": "1 mese (estensibile 2 mesi)",
+    "hint": "Art. 12 GDPR. Syllabus 4.2[documento]."
+  },
+    {
+    "question": "1. Per accedere in modo sicuro al Fascicolo Sanitario Elettronico, quali strumenti di identità digitale si possono usare?",
+    "options": ["SPID, CIE o CNS", "Solo email e password", "Solo impronta digitale", "Solo numero di telefono"],
+    "answer": "SPID, CIE o CNS",
+    "hint": "L’accesso al FSE avviene tramite sistemi di identità digitale riconosciuti."
+  },
+  {
+    "question": "2. Cosa significa autenticazione a due fattori?",
+    "options": ["Usare due elementi diversi per confermare l’identità", "Usare due password uguali", "Accedere da due dispositivi insieme", "Cambiare password ogni due giorni"],
+    "answer": "Usare due elementi diversi per confermare l’identità",
+    "hint": "Per esempio: password + codice temporaneo."
+  },
+  {
+    "question": "3. Qual è un esempio corretto di autenticazione a due fattori?",
+    "options": ["Password e codice ricevuto sull’app o via SMS", "Nome utente e cognome", "Due password diverse", "Email e browser"],
+    "answer": "Password e codice ricevuto sull’app o via SMS",
+    "hint": "Il secondo fattore serve a rendere l’accesso più sicuro."
+  },
+  {
+    "question": "4. Cosa fa un ransomware?",
+    "options": ["Blocca o cifra i file e chiede un riscatto", "Migliora la velocità del computer", "Aggiorna automaticamente il browser", "Controlla la qualità del segnale Wi-Fi"],
+    "answer": "Blocca o cifra i file e chiede un riscatto",
+    "hint": "È un malware usato per estorcere denaro alla vittima."
+  },
+  {
+    "question": "5. Quale comportamento aiuta di più a difendersi dal phishing?",
+    "options": ["Controllare con attenzione mittente e link prima di cliccare", "Aprire subito tutti gli allegati", "Disattivare l’antivirus", "Usare la stessa password ovunque"],
+    "answer": "Controllare con attenzione mittente e link prima di cliccare",
+    "hint": "Molte truffe imitano siti o messaggi ufficiali."
+  },
+  {
+    "question": "6. Se ricevi un messaggio che ti chiede con urgenza credenziali o dati personali, qual è la scelta più sicura?",
+    "options": ["Non fornire dati e verificare il messaggio tramite canali ufficiali", "Rispondere subito per evitare problemi", "Inoltrarlo a tutti i contatti", "Cliccare sul link per controllare"],
+    "answer": "Non fornire dati e verificare il messaggio tramite canali ufficiali",
+    "hint": "Le richieste urgenti e allarmistiche sono tipiche delle truffe."
+  },
+  {
+    "question": "7. Cosa indica il diritto alla portabilità dei dati previsto dal GDPR?",
+    "options": ["La possibilità di ricevere i propri dati in formato utilizzabile e trasferirli a un altro titolare", "Il diritto di pubblicare qualsiasi dato online", "Il diritto di cancellare ogni account senza richiesta", "Il diritto di usare dati altrui liberamente"],
+    "answer": "La possibilità di ricevere i propri dati in formato utilizzabile e trasferirli a un altro titolare",
+    "hint": "È uno dei diritti riconosciuti all’interessato dal GDPR."
+  },
+  {
+    "question": "8. Qual è una buona pratica per proteggere i file importanti da guasti o attacchi informatici?",
+    "options": ["Fare copie di backup regolari", "Salvare tutto solo sul desktop", "Spegnere il monitor quando non serve", "Usare sempre la stessa chiavetta USB senza controlli"],
+    "answer": "Fare copie di backup regolari",
+    "hint": "Il backup aiuta a recuperare i dati in caso di problemi."
+  },
+  {
+    "question": "9. Cosa significa che un’app richiede autorizzazioni sullo smartphone?",
+    "options": ["Che chiede il permesso di accedere a determinate funzioni o dati", "Che installa automaticamente un antivirus", "Che migliora la connessione internet", "Che cancella i file temporanei"],
+    "answer": "Che chiede il permesso di accedere a determinate funzioni o dati",
+    "hint": "Per esempio fotocamera, posizione, microfono o contatti."
+  },
+  {
+    "question": "10. Prima di installare un’app, quale controllo è più utile fare per la sicurezza?",
+    "options": ["Verificare quali autorizzazioni richiede", "Guardare solo il colore dell’icona", "Controllare se il nome è corto", "Aprirla subito senza leggere nulla"],
+    "answer": "Verificare quali autorizzazioni richiede",
+    "hint": "Le autorizzazioni devono essere coerenti con la funzione dell’app."
+  },
+    {
+    "question": "1. Cosa si intende per cifratura dei dati?",
+    "options": ["Trasformare i dati in una forma leggibile solo da chi è autorizzato", "Copiare i dati in una seconda cartella", "Stampare i dati su carta", "Eliminare automaticamente i dati vecchi"],
+    "answer": "Trasformare i dati in una forma leggibile solo da chi è autorizzato",
+    "hint": "La cifratura protegge le informazioni da accessi non autorizzati."
+  },
+  {
+    "question": "2. A cosa serve un firewall?",
+    "options": ["A controllare e bloccare accessi di rete non autorizzati", "A velocizzare sempre il computer", "A creare documenti PDF", "A correggere gli errori di battitura"],
+    "answer": "A controllare e bloccare accessi di rete non autorizzati",
+    "hint": "È uno strumento importante per la protezione della rete e del dispositivo."
+  },
+  {
+    "question": "3. Qual è una buona regola per creare una password sicura?",
+    "options": ["Usare una password lunga e difficile da indovinare", "Usare sempre '123456'", "Usare il proprio nome", "Scriverla in chiaro sul computer"],
+    "answer": "Usare una password lunga e difficile da indovinare",
+    "hint": "Meglio combinare lettere, numeri e simboli."
+  },
+  {
+    "question": "4. Perché non è consigliabile usare la stessa password per più servizi?",
+    "options": ["Perché se una password viene rubata, anche gli altri account diventano a rischio", "Perché il computer si spegne", "Perché occupa più memoria", "Perché blocca la stampante"],
+    "answer": "Perché se una password viene rubata, anche gli altri account diventano a rischio",
+    "hint": "Riutilizzare la stessa password aumenta molto il rischio."
+  },
+  {
+    "question": "5. Cosa significa furto d’identità in ambito digitale?",
+    "options": ["Uso illecito dei dati personali di qualcuno per fingere di essere quella persona", "Smarrimento della carta d’identità cartacea", "Cambio volontario della password", "Creazione di un nuovo profilo social"],
+    "answer": "Uso illecito dei dati personali di qualcuno per fingere di essere quella persona",
+    "hint": "Può servire per truffe, accessi abusivi o richieste false."
+  },
+  {
+    "question": "6. Quale tra questi è un esempio di ingegneria sociale?",
+    "options": ["Una telefonata ingannevole che cerca di farti rivelare dati personali", "Un aggiornamento ufficiale del sistema", "Una copia di backup automatica", "La compressione di un file"],
+    "answer": "Una telefonata ingannevole che cerca di farti rivelare dati personali",
+    "hint": "L’ingegneria sociale sfrutta fiducia, fretta o paura."
+  },
+  {
+    "question": "7. Cosa conviene fare quando si usa una rete Wi-Fi pubblica?",
+    "options": ["Evitare operazioni sensibili se la connessione non è affidabile", "Inserire tutte le password senza problemi", "Disattivare ogni protezione del dispositivo", "Condividere liberamente dati personali"],
+    "answer": "Evitare operazioni sensibili se la connessione non è affidabile",
+    "hint": "Le reti pubbliche possono esporre i dati a maggiori rischi."
+  },
+  {
+    "question": "8. Qual è il vantaggio principale del blocco schermo su smartphone o computer?",
+    "options": ["Impedire l’accesso ai dati a persone non autorizzate", "Aumentare la luminosità", "Ridurre la dimensione dei file", "Migliorare la qualità audio"],
+    "answer": "Impedire l’accesso ai dati a persone non autorizzate",
+    "hint": "PIN, password o biometria aiutano a proteggere il dispositivo."
+  },
+  {
+    "question": "9. Se sospetti che un account sia stato compromesso, qual è la prima azione consigliata?",
+    "options": ["Cambiare subito la password", "Ignorare il problema", "Spegnere solo il monitor", "Creare un nuovo sfondo desktop"],
+    "answer": "Cambiare subito la password",
+    "hint": "Dopo il cambio password, è utile controllare anche accessi e dispositivi collegati."
+  },
+  {
+    "question": "10. Perché è importante aggiornare sistema operativo e applicazioni?",
+    "options": ["Per correggere vulnerabilità e migliorare la sicurezza", "Solo per cambiare le icone", "Per cancellare tutti i documenti", "Per disattivare internet"],
+    "answer": "Per correggere vulnerabilità e migliorare la sicurezza",
+    "hint": "Molti aggiornamenti servono proprio a chiudere falle di sicurezza."
+  },
+  {
+    "question": "1. Qual è un comportamento corretto per proteggere la propria privacy sui social network?",
+    "options": ["Controllare e limitare chi può vedere i propri contenuti", "Accettare qualsiasi richiesta di amicizia", "Pubblicare sempre dati personali completi", "Usare lo stesso profilo per ogni attività senza controlli"],
+    "answer": "Controllare e limitare chi può vedere i propri contenuti",
+    "hint": "Le impostazioni di privacy aiutano a ridurre la diffusione indesiderata dei dati personali."
+  },
+  {
+    "question": "2. Cosa si intende per dati personali?",
+    "options": ["Informazioni che identificano o rendono identificabile una persona", "Solo i dati salvati sul computer", "Solo le password", "Solo i dati bancari"],
+    "answer": "Informazioni che identificano o rendono identificabile una persona",
+    "hint": "Nome, email, numero di telefono e altri elementi possono essere dati personali."
+  },
+  {
+    "question": "3. Quale scelta è più sicura quando un sito chiede più dati del necessario?",
+    "options": ["Valutare se il servizio è affidabile e fornire solo i dati indispensabili", "Inserire tutti i dati richiesti senza leggere", "Usare dati inventati in ogni caso", "Condividere anche documenti personali subito"],
+    "answer": "Valutare se il servizio è affidabile e fornire solo i dati indispensabili",
+    "hint": "È buona pratica condividere solo le informazioni realmente necessarie."
+  },
+  {
+    "question": "4. Perché è importante effettuare il logout da un servizio online quando si usa un dispositivo condiviso?",
+    "options": ["Per evitare che altre persone possano accedere al proprio account", "Per aumentare la velocità di internet", "Per scaricare più file", "Per aggiornare automaticamente il browser"],
+    "answer": "Per evitare che altre persone possano accedere al proprio account",
+    "hint": "Sui dispositivi condivisi lasciare l’account aperto espone a rischi di accesso non autorizzato."
+  },
+  {
+    "question": "5. Qual è una buona abitudine per ridurre il rischio di perdere dati importanti?",
+    "options": ["Salvare copie di sicurezza in modo regolare", "Tenere tutto in un solo dispositivo senza copie", "Aprire allegati sospetti per controllare", "Disattivare gli aggiornamenti di sistema"],
+    "answer": "Salvare copie di sicurezza in modo regolare",
+    "hint": "Il backup periodico aiuta a recuperare i dati in caso di guasti o attacchi."
+  },
+  {
+    "question": "6. Quale situazione può indicare un possibile tentativo di truffa online?",
+    "options": ["Un messaggio che crea urgenza e chiede dati personali o pagamenti immediati", "Una normale notifica di aggiornamento", "Un promemoria del calendario", "Una pagina di impostazioni del telefono"],
+    "answer": "Un messaggio che crea urgenza e chiede dati personali o pagamenti immediati",
+    "hint": "Fretta, minacce o richieste anomale sono segnali tipici di truffa."
+  },
+  {
+    "question": "7. Cosa conviene fare prima di scaricare un allegato ricevuto da un mittente sconosciuto?",
+    "options": ["Verificare l’identità del mittente e la reale necessità dell’allegato", "Aprirlo subito per curiosità", "Inoltrarlo ad altri contatti", "Disattivare l’antivirus per evitare blocchi"],
+    "answer": "Verificare l’identità del mittente e la reale necessità dell’allegato",
+    "hint": "Molti malware arrivano tramite allegati apparentemente innocui."
+  },
+  {
+    "question": "8. In ambito di benessere digitale, quale comportamento è consigliabile?",
+    "options": ["Fare pause regolari durante l’uso prolungato dei dispositivi", "Usare il computer per molte ore senza interruzioni", "Tenere lo schermo sempre troppo vicino agli occhi", "Ignorare postura e illuminazione"],
+    "answer": "Fare pause regolari durante l’uso prolungato dei dispositivi",
+    "hint": "Pause, postura corretta e attenzione alla vista aiutano a proteggere la salute."
+  },
+  {
+    "question": "9. Qual è una pratica utile per ridurre l’impatto ambientale delle tecnologie digitali?",
+    "options": ["Spegnere o mettere in risparmio energetico i dispositivi quando non servono", "Lasciare sempre tutto acceso", "Cambiare dispositivo molto spesso senza necessità", "Stampare sempre ogni documento"],
+    "answer": "Spegnere o mettere in risparmio energetico i dispositivi quando non servono",
+    "hint": "Un uso più consapevole dei dispositivi aiuta a ridurre consumi ed emissioni."
+  },
+  {
+    "question": "10. Dove vanno smaltiti correttamente computer, smartphone o altri dispositivi elettronici non più utilizzabili?",
+    "options": ["Nei centri di raccolta o nei canali autorizzati per i RAEE", "Nel rifiuto indifferenziato", "In qualsiasi contenitore per carta", "Abbandonati insieme ai rifiuti domestici"],
+    "answer": "Nei centri di raccolta o nei canali autorizzati per i RAEE",
+    "hint": "I rifiuti elettronici richiedono uno smaltimento specifico e corretto."
+  }  
 ];
 
 // =====================================================================================
