@@ -1,71 +1,19 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simulazione Esame DIGCOMP 2.2</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        body { font-family: sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
-        #quiz-container { max-width: 800px; margin: 50px auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-        #start-button { padding: 10px 20px; font-size: 1.2em; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; margin-top: 20px; }
-        #start-button:hover { background-color: #0056b3; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigComp 2.2 · Area 4 · Test | Dott. Salvatore Trono</title>
+<meta name="description" content="Test di autovalutazione DigComp 2.2 Area 4: sicurezza. © Dott. Salvatore Trono — riproduzione vietata.">
+<meta name="author" content="Dott. Salvatore Trono">
+<meta name="copyright" content="© Dott. Salvatore Trono — Tutti i diritti riservati">
+<meta name="theme-color" content="#1c64d1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c64d1'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3EST%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="trono.css">
 </head>
 <body>
-
-    <div id="quiz-container">
-        
-        <div id="start-screen">
-            <h1>Simulazione Esame DIGCOMP 2.2</h1>
-            <p>Il test consiste in <strong>30 domande</strong> selezionate casualmente da un paniere di 100, focalizzate sull'Area 4 (Sicurezza).</p>
-            <p>Tempo massimo a disposizione: <strong>45 minuti</strong>.</p>
-            <p>Soglia di superamento: <strong>80%</strong> (24 risposte esatte).</p>
-            <button id="start-button">INIZIA SIMULAZIONE</button>
-        </div>
-
-        <div id="quiz-content" style="display: none;">
-
-            <div id="status-bar">
-                <p>Domanda <span id="current-num">0</span> di <span id="total-num">30</span></p>
-                <p>Tempo Rimanente: <strong id="timer-display">45:00</strong></p>
-                <p>Punteggio: <strong id="score">0</strong></p>
-            </div>
-
-            <div id="question-area">
-                <h2 id="question">Caricamento Domanda...</h2>
-                
-                <form id="options-form">
-                    <label class="option-label" for="opt-0-input">
-                        <input type="radio" name="answer" id="opt-0-input" value="" disabled>
-                        <span class="option-text" id="opt-0"></span>
-                    </label>
-                    
-                    <label class="option-label" for="opt-1-input">
-                        <input type="radio" name="answer" id="opt-1-input" value="" disabled>
-                        <span class="option-text" id="opt-1"></span>
-                    </label>
-                    
-                    <label class="option-label" for="opt-2-input">
-                        <input type="radio" name="answer" id="opt-2-input" value="" disabled>
-                        <span class="option-text" id="opt-2"></span>
-                    </label>
-                    
-                    <label class="option-label" for="opt-3-input">
-                        <input type="radio" name="answer" id="opt-3-input" value="" disabled>
-                        <span class="option-text" id="opt-3"></span>
-                    </label>
-                </form>
-
-            </div>
-
-            <div id="feedback-area" style="display: none;">
-                <p id="feedback-message"><strong></strong></p>
-            </div>
-            
-            <div id="controls">
-                </div>
-
-        </div> </div> <script src="script.js"></script>
+<noscript><p style="padding:24px">Per usare questa pagina è necessario attivare JavaScript nel browser.<br>© Dott. Salvatore Trono — Riproduzione vietata.</p></noscript>
+<script src="domande.js"></script>
+<script src="trono-quiz.js"></script>
 </body>
 </html>
